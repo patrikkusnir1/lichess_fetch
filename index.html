@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Document</title>
+</head>
+<body>
+  <h1>My lost games</h1>
+  <p>Username: <span id="userName"></span></p>
+  <table id="game">Games:
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Result</th>
+        <th>Opening</th>
+        <th>Color</th>
+        <th>Date</th>
+        <th>Source</th>
+        <th>Analyzed?</th>
+        <th>Cause of loss</th>
+      </tr>
+    </thead>
+    <tbody id="gameList"></tbody>
+  </table>
+  <table id="statsTable">
+    <thead>
+      <tr></tr>
+        <th>Opening</th>
+        <th>Wins</th>
+        <th>Loses</th>
+        <th>Draws</th>
+        <th>Total</th>
+        <th>Win</th>
+    </thead>
+  </table>
+  <p id="summary"></p>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="index.js"></script>
+</body>
+</html>
